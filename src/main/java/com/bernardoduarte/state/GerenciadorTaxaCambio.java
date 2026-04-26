@@ -1,4 +1,4 @@
-package com.bernardoduarte.decorator;
+package com.bernardoduarte.state;
 
 import java.util.ArrayList;
 import java.util.List;
@@ -11,8 +11,14 @@ public class GerenciadorTaxaCambio {
         taxas.add(taxaCambio);
     }
 
+    public void avancarEstadoDeTodasAsTaxas() {
+        for (TaxaCambio taxa : taxas) {
+            taxa.avancarEstado();
+        }
+    }
+
     public void exibirPainel() {
-        System.out.println("=== Gerenciador de Taxa de Cambio (Decorator) ===");
+        System.out.println("=== Gerenciador de Taxa de Cambio (State) ===");
         for (TaxaCambio taxa : taxas) {
             taxa.exibirInfo();
         }

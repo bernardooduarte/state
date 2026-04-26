@@ -1,8 +1,8 @@
-package com.bernardoduarte.decorator;
+package com.bernardoduarte.state;
 
 public abstract class TaxaCambioFactory {
     public abstract TaxaCambio criarTaxa(double valorEmReais);
 
-    public abstract FormatadorValor criarFormatadorValor();
+    public abstract EstadoTaxaCambio criarEstadoInicial();
 }
 

@@ -1,10 +1,10 @@
-package com.bernardoduarte.decorator;
+package com.bernardoduarte.state;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
 
 @SpringBootTest
-class DecoratorApplicationTests {
+class StateApplicationTests {
 
 	@Test
 	void contextLoads() {

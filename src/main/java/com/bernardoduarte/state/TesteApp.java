@@ -1,4 +1,4 @@
-package com.bernardoduarte.decorator;
+package com.bernardoduarte.state;
 
 public class TesteApp {
 
@@ -17,10 +17,15 @@ public class TesteApp {
         gerenciador.adicionarTaxa(euro);
         gerenciador.adicionarTaxa(libra);
 
+        System.out.println("\nPainel inicial (Estado: moeda de origem):");
         gerenciador.exibirPainel();
 
-        System.out.println("\nEncadeando decorators em tempo de execucao...");
-        dolar.setFormatador(new FormatadorRealBrasileiro(new FormatadorDolarAmericano(new FormatadorBase())));
+        System.out.println("\nAvancando para o proximo estado (visualizacao em reais)...");
+        gerenciador.avancarEstadoDeTodasAsTaxas();
+        gerenciador.exibirPainel();
+
+        System.out.println("\nAvancando para o proximo estado (visualizacao comparativa)...");
+        gerenciador.avancarEstadoDeTodasAsTaxas();
         gerenciador.exibirPainel();
     }
 
